@@ -1,0 +1,17 @@
+% SPDX-FileCopyrightText: Copyright (c) 2021-2026 Yegor Bugayenko
+% SPDX-License-Identifier: MIT
+
+\input{regression-test.tex}
+\documentclass{article}
+\usepackage{to-be-determined}
+\usepackage{lineno}
+\begin{document}
+
+\START
+
+\setbox0=\hbox{\tbd{Prove this by induction.}}
+\linenumbers
+\setbox2=\hbox{\tbd{Prove this by induction.}}
+\TYPE{Highlighted text \ifdim\wd0=\wd2 survives\else disappears\fi\space under line numbers}
+
+\END

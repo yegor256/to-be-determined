@@ -9,6 +9,7 @@ soft fail-fast
 soft href-ul
 soft hypdoc
 soft l3build
+soft lineno
 soft lm
 soft mathtools
 soft microtype

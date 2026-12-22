@@ -125,9 +125,11 @@
 
 % \begin{macro}{\tbd}
 % \changes{v0.3.1}{2024/10/11}{Now, it works in math mode too.}
-% Finally, we define the |\tbd| command:
+% Finally, we define the |\tbd| command, giving |\par| its original meaning back,
+% since |\hl| loses its text when \href{https://ctan.org/pkg/lineno}{lineno} redefines it:
 %    \begin{macrocode}
 \makeatletter\newcommand\tbd[1]{{%
+  \ifdefined\@@@par\let\par\@@@par\fi%
   \iftbd@off\else%
     \sethlcolor{yellow}%
     \iftbd@hide%
